@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-obsidian: #1A1C19;
+  --color-sand: #F4F1ED;
+  --color-clay: #C17767;
+  --color-flora: #7A8B76;
+  --color-gold: #D4AF37;
+}
+
+body {
+  background-color: var(--color-sand);
+  color: var(--color-obsidian);
+  font-family: var(--font-sans);
+}
+
